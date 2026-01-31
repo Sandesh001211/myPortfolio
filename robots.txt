@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sandesh001211.github.io/A_Portfolio/sitemap.xml
