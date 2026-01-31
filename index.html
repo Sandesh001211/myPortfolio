@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandesh | Creative Developer</title>
+    <meta name="description"
+        content="Portfolio of Sandesh Dongaonkar, a Software Developer focusing on Python, Java, and Crafting Digital Experiences.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Inter:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="mesh-gradient"></div>
+    <div class="mouse-spotlight"></div>
+
+    <nav>
+        <a href="#" class="logo">Sandesh<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#knowledge">Knowledge</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div style="display: flex; gap: 1rem; align-items: center;">
+            <button id="theme-toggle"
+                style="background: none; border: 1px solid var(--card-border); color: var(--text-white); cursor: pointer; padding: 8px; border-radius: 10px; display: flex; align-items: center; justify-content: center; transition: 0.3s;"
+                onmouseover="this.style.borderColor='var(--accent-primary)'"
+                onmouseout="this.style.borderColor='var(--card-border)'">
+                <i data-lucide="moon" id="theme-icon" style="width: 20px;"></i>
+            </button>
+            <a href="https://www.linkedin.com/in/sandesh-dongaonkar-/" target="_blank"
+                style="color: var(--text-white); transition: 0.3s;"
+                onmouseover="this.style.color='var(--accent-primary)'"
+                onmouseout="this.style.color='var(--text-white)'">
+                <i data-lucide="linkedin" style="width: 22px;"></i>
+            </a>
+            <a href="https://github.com/Sandesh001211" target="_blank"
+                style="color: var(--text-white); transition: 0.3s;"
+                onmouseover="this.style.color='var(--accent-primary)'"
+                onmouseout="this.style.color='var(--text-white)'">
+                <i data-lucide="github" style="width: 22px;"></i>
+            </a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" data-reveal>
+            <div class="hero-avatar-container">
+                <div class="avatar-glow"></div>
+                <img src="assets/sandesh_avatar.jpg" alt="Sandesh" class="hero-avatar">
+            </div>
+            <span class="section-label">Software Developer</span>
+            <h1 class="gradient-text">SANDESH <br>DONGAONKAR</h1>
+            <p>Crafting high-performance digital solutions with Java and Python. Currently pursuing MCA in Pune with a
+                focus on scalable engineering.</p>
+            <div style="margin-top: 3rem; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
+                <a href="#work" class="cta-btn primary-cta">Explore Work</a>
+                <button class="cta-btn cert-trigger" data-cert="assets/Sandesh_Canva_Resume.pdf"
+                    style="background: rgba(255,255,255,0.05); border: 1px solid var(--card-border); color: var(--text-white);">View
+                    Resume</button>
+                <a href="assets/Sandesh_Canva_Resume.pdf" download="Sandesh_Dongaonkar_Resume.pdf" class="cta-btn"
+                    style="border: 1px solid var(--accent-secondary); color: var(--accent-secondary);">Download
+                    Resume</a>
+            </div>
+        </section>
+
+        <div class="container">
+            <!-- Projects Section -->
+            <span class="section-label" id="work">Featured Projects</span>
+            <div class="section-grid">
+                <div class="luxury-card" data-reveal>
+                    <div class="project-content">
+                        <div class="project-visual">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop"
+                                alt="ResolveTrack">
+                        </div>
+                        <div>
+                            <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">ResolveTrack</h2>
+                            <p style="color: var(--text-dim); margin-bottom: 2rem;">A revolutionary resolutions tracker
+                                built with Firebase, featuring advanced heatmap visualizations and automated
+                                notification systems.</p>
+                            <div class="skill-list" style="margin-bottom: 2.5rem;">
+                                <span class="skill-tag">Java</span>
+                                <span class="skill-tag">Firebase</span>
+                                <span class="skill-tag">Material 3</span>
+                            </div>
+                            <a href="https://github.com/Sandesh001211/ResolutionTracker" target="_blank"
+                                class="cta-btn primary-cta">
+                                <i data-lucide="github" style="width: 18px;"></i>
+                                Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Knowledge Section -->
+            <div style="margin-top: 100px;">
+                <span class="section-label" id="knowledge">Knowledge Base</span>
+                <div class="section-grid">
+                    <!-- Education -->
+                    <div class="luxury-card" style="grid-column: span 7;" data-reveal>
+                        <h2 style="margin-bottom: 3rem;">Education</h2>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="section-label" style="color: var(--text-dim);">2024 - Present</span>
+                            <h3 style="font-size: 1.5rem;">Master of Computer Application</h3>
+                            <p style="color: var(--text-dim);">Dr. D.Y Patil Institute, Akurdi, Pune</p>
+                            <span
+                                style="font-weight: 800; color: var(--accent-secondary); margin-top: 5px; display: block;">CGPA:
+                                8.23/10</span>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="section-label" style="color: var(--text-dim);">2021 - 2024</span>
+                            <h3 style="font-size: 1.5rem;">B.Sc Computer Science</h3>
+                            <p style="color: var(--text-dim);">MGMs College, Nanded</p>
+                            <span
+                                style="font-weight: 800; color: var(--accent-secondary); margin-top: 5px; display: block;">CGPA:
+                                9.50/10</span>
+                        </div>
+                    </div>
+
+                    <!-- Skills -->
+                    <div class="luxury-card" style="grid-column: span 5;" data-reveal>
+                        <h2 style="margin-bottom: 3rem;">Stack</h2>
+                        <div class="skill-list">
+                            <span class="skill-tag">Java Expert</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Firebase</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Android</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">API Design</span>
+                        </div>
+                    </div>
+
+                    <!-- Leadership -->
+                    <div class="luxury-card" style="grid-column: span 12;" data-reveal>
+                        <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 1rem;">
+                            <span class="section-label">Leadership & Impact</span>
+                            <h2 style="font-size: 2rem;">Class Representative</h2>
+                            <p style="font-size: 1.1rem; color: var(--text-dim); max-width: 800px; line-height: 1.6;">
+                                Served as <strong>Lead Class Representative</strong> for 3 consecutive years at MGMs
+                                College of CS and IT.
+                                Acted as the primary liaison between students and administration, managing department
+                                budgets
+                                and coordinating major academic and extracurricular events.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Certifications -->
+                    <div class="luxury-card" style="grid-column: span 12;" data-reveal>
+                        <h2 style="margin-bottom: 2.5rem;">Certifications</h2>
+                        <div class="cert-grid">
+                            <button class="glass-btn cert-trigger" data-cert="assets/Programming In Java.pdf">
+                                <span class="section-label">NPTEL</span>
+                                <h3 style="color: var(--text-white); margin: 0;">Programming in Java</h3>
+                                <span style="font-size: 0.8rem; color: var(--accent-primary);">View Document →</span>
+                            </button>
+                            <button class="glass-btn cert-trigger"
+                                data-cert="assets/java_basic certificate _hackerank.pdf">
+                                <span class="section-label">HackerRank</span>
+                                <h3 style="color: var(--text-white); margin: 0;">Java Basic</h3>
+                                <span style="font-size: 0.8rem; color: var(--accent-primary);">View Document →</span>
+                            </button>
+                            <button class="glass-btn cert-trigger" data-cert="assets/Public Speaking.pdf">
+                                <span class="section-label">NPTEL</span>
+                                <h3 style="color: var(--text-white); margin: 0;">Public Speaking</h3>
+                                <span style="font-size: 0.8rem; color: var(--accent-primary);">View Document →</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Section -->
+            <div style="margin-top: 100px;">
+                <div class="luxury-card" id="contact"
+                    style="text-align: center; background: linear-gradient(to bottom right, var(--card-bg), rgba(139, 92, 246, 0.05));"
+                    data-reveal>
+                    <span class="section-label">Get in touch</span>
+                    <h2 style="font-size: 3.5rem; margin-bottom: 1rem;">Let's build something <span
+                            class="gradient-text">exceptional.</span></h2>
+                    <p style="color: var(--text-dim); margin-bottom: 3rem;">Currently open for internship and full-time
+                        opportunities.</p>
+                    <form action="https://formspree.io/f/mgozwvwo" method="POST"
+                        style="max-width: 600px; margin: 0 auto; display: grid; gap: 1rem;">
+                        <input type="text" name="name" placeholder="Name" required
+                            style="background: rgba(255,255,255,0.03); border: 1px solid var(--card-border); padding: 1.2rem; border-radius: 12px; color: var(--text-white);">
+                        <input type="email" name="email" placeholder="Email" required
+                            style="background: rgba(255,255,255,0.03); border: 1px solid var(--card-border); padding: 1.2rem; border-radius: 12px; color: var(--text-white);">
+                        <textarea name="message" placeholder="Project Description" rows="4" required
+                            style="background: rgba(255,255,255,0.03); border: 1px solid var(--card-border); padding: 1.2rem; border-radius: 12px; color: var(--text-white);"></textarea>
+                        <button type="submit" class="cta-btn primary-cta"
+                            style="justify-content: center; width: 100%;">Connect with me</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer
+        style="padding: 60px 8%; border-top: 1px solid var(--card-border); text-align: center; color: var(--text-dim);">
+        <p>&copy; 2026 Sandesh Dongaonkar. Software Engineering Portfolio.</p>
+    </footer>
+
+    <!-- Viewer Modal -->
+    <div id="viewer"
+        style="position: fixed; inset: 0; background: rgba(0,0,0,0.95); backdrop-filter: blur(10px); display: none; z-index: 2000; justify-content: center; align-items: center; padding: 40px;">
+        <button id="close-viewer"
+            style="position: absolute; top: 30px; right: 30px; background: none; border: none; color: white; font-size: 2rem; cursor: pointer;">&times;</button>
+        <iframe id="pdf-frame" src=""
+            style="width: 100%; max-width: 1100px; height: 85vh; border-radius: 20px; border: 1px solid var(--card-border);"></iframe>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
