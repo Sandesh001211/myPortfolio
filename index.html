@@ -47,7 +47,13 @@
             <li><a href="#knowledge">Knowledge</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-        <div style="display: flex; gap: 1rem; align-items: center;">
+        <div class="nav-actions" style="display: flex; gap: 1rem; align-items: center;">
+            <button id="menu-toggle" class="mobile-only"
+                style="background: none; border: 1px solid var(--card-border); color: var(--text-white); cursor: pointer; padding: 8px; border-radius: 10px; display: none; align-items: center; justify-content: center; transition: 0.3s;"
+                onmouseover="this.style.borderColor='var(--accent-primary)'"
+                onmouseout="this.style.borderColor='var(--card-border)'">
+                <i data-lucide="menu" id="menu-icon" style="width: 20px;"></i>
+            </button>
             <button id="theme-toggle"
                 style="background: none; border: 1px solid var(--card-border); color: var(--text-white); cursor: pointer; padding: 8px; border-radius: 10px; display: flex; align-items: center; justify-content: center; transition: 0.3s;"
                 onmouseover="this.style.borderColor='var(--accent-primary)'"
