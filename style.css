@@ -79,6 +79,12 @@ h3,
     background: radial-gradient(800px circle at var(--x) var(--y), rgba(139, 92, 246, 0.1), transparent 80%);
 }
 
+@media (max-width: 768px) {
+    .mouse-spotlight {
+        display: none;
+    }
+}
+
 /* Typography */
 .section-label {
     font-size: 0.75rem;
@@ -139,6 +145,10 @@ nav {
 
 .nav-links a:hover {
     color: white;
+}
+
+.mobile-only-link {
+    display: none;
 }
 
 /* Hero */
@@ -379,7 +389,7 @@ nav {
 }
 
 /* Responsive Design Improvements */
-@media (max-width: 1024px) {
+@media (max-width: 1100px) {
     nav {
         padding: 0 5%;
     }
@@ -387,16 +397,21 @@ nav {
     .container {
         padding: 0 5% 80px;
     }
-
-    .hero-avatar {
-        width: 140px;
-        height: 140px;
-    }
 }
 
 @media (max-width: 768px) {
+    body {
+        font-size: 15px;
+    }
+
     #menu-toggle {
         display: flex !important;
+    }
+
+    /* Hide social links from nav on mobile to prevent overcrowding */
+    .nav-actions a[href*="linkedin"],
+    .nav-actions a[href*="github"] {
+        display: none !important;
     }
 
     .nav-links {
@@ -410,7 +425,7 @@ nav {
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 2rem;
+        gap: 2.5rem;
         transform: translateY(-100%);
         opacity: 0;
         transition: 0.5s cubic-bezier(0.2, 1, 0.2, 1);
@@ -425,21 +440,70 @@ nav {
         pointer-events: all;
     }
 
+    .mobile-only-link {
+        display: list-item;
+    }
+
+    /* Add social links back inside the mobile menu */
+    /* .nav-links::after {
+        content: 'Connect with me';
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        color: var(--text-dim);
+        margin-top: 2rem;
+    } */
+
     .nav-links a {
-        font-size: 1.5rem;
+        font-size: 1.8rem;
+    }
+
+    .hero {
+        padding-top: 140px;
+        padding-bottom: 60px;
     }
 
     .hero h1 {
-        font-size: 3.5rem;
+        font-size: clamp(2.2rem, 12vw, 3.5rem);
+        line-height: 1.1;
+        overflow-wrap: anywhere;
+        letter-spacing: -0.04em;
     }
 
     .hero p {
-        font-size: 1.1rem;
+        font-size: 1.05rem;
+        padding: 0 5%;
+        margin-bottom: 2rem;
+    }
+
+    #close-viewer {
+        top: 15px !important;
+        right: 15px !important;
+        font-size: 2.5rem !important;
+    }
+
+    #pdf-frame {
+        height: 85vh;
+        width: 100%;
+        border-radius: 15px;
+    }
+
+    .container {
+        margin-top: 40px;
+    }
+
+    section {
+        margin-bottom: 60px;
+    }
+
+    .hero-avatar {
+        width: 120px;
+        height: 120px;
     }
 
     .luxury-card {
-        padding: 1.5rem;
-        border-radius: 24px;
+        padding: 1.5rem !important;
+        border-radius: 20px;
     }
 
     .project-content {
@@ -453,47 +517,74 @@ nav {
         gap: 1.5rem;
     }
 
-    .luxury-card {
+    .luxury-card[style*="grid-column"] {
         grid-column: span 12 !important;
+    }
+
+    .timeline-item {
+        padding-left: 1.5rem;
+    }
+
+    .timeline-item h3 {
+        font-size: 1.25rem !important;
     }
 
     .cert-grid {
         grid-template-columns: 1fr;
+        gap: 1rem;
     }
 
-    #viewer {
-        padding: 10px;
-    }
-
-    #pdf-frame {
-        height: 80vh;
+    .cta-btn {
+        width: 100%;
+        justify-content: center;
+        font-size: 1rem;
+        padding: 1rem 1.5rem;
     }
 }
 
 @media (max-width: 480px) {
     .hero h1 {
-        font-size: 2.5rem;
+        font-size: 2.2rem;
     }
 
     .nav-actions {
-        gap: 0.5rem !important;
+        gap: 0.75rem !important;
+    }
+
+    .logo {
+        font-size: 1.2rem;
     }
 
     .section-label {
-        font-size: 0.7rem;
-    }
-
-    .cta-btn {
-        padding: 1rem 1.5rem;
-        width: 100%;
-        justify-content: center;
+        font-size: 0.65rem;
+        letter-spacing: 0.15em;
     }
 
     .luxury-card h2 {
-        font-size: 1.8rem !important;
+        font-size: 1.6rem !important;
     }
 
     #contact h2 {
-        font-size: 2rem !important;
+        font-size: 1.8rem !important;
     }
+
+    form input,
+    form textarea {
+        padding: 1rem !important;
+        font-size: 1rem;
+    }
+}
+
+/* Fix for horizontal scroll issues */
+html,
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    position: relative;
+}
+
+* {
+    max-width: 100%;
 }
